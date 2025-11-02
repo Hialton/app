@@ -1,84 +1,74 @@
-# Travel Journal App - CRA & Vite Comparison
+# Travel Journal - Vite Version
 
-This repository contains two identical Travel Journal applications built with different React build tools to demonstrate the differences between **Create React App (CRA)** and **Vite**.
+A travel journal app built with **Vite** and React, showcasing beautiful travel destinations with photos from Unsplash.
 
-## 📁 Project Structure
+## Features
 
-```
-.
-├── travel-journal/          # Create React App version
-│   ├── src/
-│   ├── public/
-│   └── package.json
-│
-├── travel-journal-vite/      # Vite version
-│   ├── src/
-│   ├── index.html
-│   └── package.json
-│
-└── DEVELOPMENT_GUIDE.md      # Comprehensive comparison guide
-```
+- 🗺️ Travel destinations: Japan, Australia, and Norway
+- 📸 High-quality images from Unsplash
+- 🔗 Links to Google Maps for each location
+- 📱 Responsive design (mobile and desktop)
+- ⚡ Fast development with Vite's HMR
 
-## 🚀 Quick Start
+## Getting Started
 
-### Create React App Version
+### Prerequisites
+
+- Node.js (v18 or higher recommended)
+- npm or yarn
+
+### Installation
 
 ```bash
-cd travel-journal
+# Install dependencies
 npm install
-npm start
-# Opens at http://localhost:3000
 ```
 
-### Vite Version
+### Development
 
 ```bash
-cd travel-journal-vite
-npm install
+# Start development server
 npm run dev
-# Opens at http://localhost:5173
+
+# The app will open at http://localhost:5173
 ```
 
-## 📊 App Features
+### Build for Production
 
-Both apps are identical and include:
+```bash
+# Create optimized production build
+npm run build
 
-- 🗺️ **Three travel destinations**: Japan (Mount Fuji), Australia (Sydney Opera House), and Norway (Geirangerfjord)
-- 📸 **Unsplash images**: High-quality photos via provided URLs
-- 🔗 **Google Maps links**: Direct links to each location
-- 📱 **Responsive design**: Works beautifully on mobile and desktop
-- 🎨 **Modern UI**: Clean, card-based layout with beautiful styling
+# Preview production build locally
+npm run preview
+```
 
-## 📚 Documentation
+The production build will be in the `dist/` directory.
 
-See **[DEVELOPMENT_GUIDE.md](./DEVELOPMENT_GUIDE.md)** for comprehensive information about:
+## Project Structure
 
-- ✅ **CRA vs Vite**: Detailed comparison of both build tools
-- ✅ **Development Mode**: How development mode works in both tools
-- ✅ **Production Mode**: Production builds and optimizations
-- ✅ **Performance**: Bundle sizes and build times
-- ✅ **Migration Guide**: How to migrate from CRA to Vite
+```
+travel-journal-vite/
+├── index.html          # Entry HTML file
+├── vite.config.js      # Vite configuration
+├── package.json        # Dependencies and scripts
+└── src/
+    ├── main.jsx        # Application entry point
+    ├── App.jsx         # Main App component
+    ├── App.css         # App styles
+    └── index.css       # Global styles
+```
 
-## 🔑 Key Differences Summary
+## Technologies
 
-| Feature | Create React App | Vite |
-|---------|------------------|------|
-| **Dev Server Startup** | ~10-30 seconds | < 1 second |
-| **HMR Speed** | Moderate | Lightning-fast |
-| **Build Tool** | Webpack | Rollup (prod) / ESM (dev) |
-| **Configuration** | Hidden (need eject) | Flexible (vite.config.js) |
-| **Bundle Size** | Larger | Smaller |
-| **Modern Features** | Standard | Excellent |
+- **React 19** - UI library
+- **Vite 6** - Build tool and dev server
+- **CSS3** - Styling
 
-## 📖 Learn More
+## Learn More
 
-- **Development vs Production**: Understanding the differences between development and production modes
-- **Build Optimization**: How each tool optimizes for production
-- **Best Practices**: When to use which tool
-
-For detailed information, see the [DEVELOPMENT_GUIDE.md](./DEVELOPMENT_GUIDE.md).
-
----
-
-**Note**: Both apps use the same React code and styling. The only difference is the build tool configuration.
+See `DEVELOPMENT_GUIDE.md` in the root directory for detailed information about:
+- Differences between CRA and Vite
+- Development vs Production modes
+- Performance optimizations
 
